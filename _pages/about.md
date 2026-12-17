@@ -12,6 +12,7 @@ Hello! I am a 4-th year Ph.D. candidate in the [Department of Data Science](http
 Before Joining, I received M.S. in [Computer Science](https://www.cs.columbia.edu/) from Columbia University and B.S. double major in [Data Science](https://datascience.ucsd.edu/) and [Probability & Statistics](https://math.ucsd.edu/) from University of California, San Diego. During my undergraduate study at UCSD, I was fortunate to learn and advised by Prof. [Jingbo Shang](https://shangjingbo1226.github.io/).
 
 ## News
+- Dec, 2027 - Our paper "Code2Evidence: Explicit Knowledge Organization for Multi-Agent Search and Reasoning" is accepted by ICLR 2027.
 - Aug, 2026 - Our paper "DIP: Dynamic In-Context Planner For Diffusion Language Models" is accepted by EMNLP 2026. 
 - May, 2026 - Our paper "Solving Constrained Optimization Problems as ODE-based Models Using Reinforcement Learning" is accepted by TMLR 2026.
 - Dec, 2025 - I will be joining Meta as a summer SWE (ML) intern in Menlo Park, California.
